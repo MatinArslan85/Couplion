@@ -1,0 +1,49 @@
+{
+  "name": "Couplion",
+  "tagline": "A Private World for Two.",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "status": "Product and engineering baseline; implementation audit required",
+  "proposed_stack": {
+    "client": "Flutter/Dart (provisional; audit existing repository first)",
+    "state_management": "Riverpod",
+    "navigation": "GoRouter",
+    "backend": "Supabase",
+    "database": "PostgreSQL",
+    "subscriptions": "RevenueCat (subject to entitlement design)",
+    "analytics": "Firebase Analytics or privacy-reviewed alternative",
+    "crash_reporting": "Crashlytics or platform-appropriate alternative"
+  },
+  "navigation": [
+    "Home",
+    "Chat",
+    "Together",
+    "Memories",
+    "Profile"
+  ],
+  "primary_unit": "Couple Space with exactly two active members",
+  "docs": [
+    "docs/00-project/PROJECT_BRIEF.md",
+    "docs/01-product/PRD.md",
+    "docs/01-product/USER_PERSONAS_AND_JOURNEYS.md",
+    "docs/01-product/OPEN_DECISIONS.md",
+    "docs/02-design/UI_UX_SPEC.md",
+    "docs/02-design/DESIGN_SYSTEM.md",
+    "docs/02-design/USER_FLOWS.md",
+    "docs/03-technical/TECHNICAL_ARCHITECTURE.md",
+    "docs/03-technical/DATABASE_SCHEMA.md",
+    "docs/03-technical/SECURITY_AND_PRIVACY.md",
+    "docs/03-technical/API_AND_REALTIME_CONTRACTS.md",
+    "docs/03-technical/DECISIONS.md",
+    "docs/04-quality/QA_STRATEGY.md",
+    "docs/04-quality/ANALYTICS_AND_KPIS.md",
+    "docs/05-delivery/IMPLEMENTATION_PLAN.md",
+    "docs/05-delivery/BACKLOG.md",
+    "docs/05-delivery/DEFINITION_OF_DONE.md",
+    "docs/06-release/APP_STORE_RELEASE_CHECKLIST.md",
+    "docs/06-release/PRIVACY_AND_LEGAL_LAUNCH_GATE.md",
+    "docs/07-operations/CLAUDE_WORKFLOW.md"
+  ]
+}

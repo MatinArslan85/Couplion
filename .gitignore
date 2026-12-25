@@ -1,0 +1,9 @@
+.DS_Store
+**/build/
+**/.dart_tool/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+Pods/
+node_modules/
+.env*

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><title>Couplion</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "outline-variant": "#d6c1c5", "on-error-container": "#93000a", "on-primary-container": "#ee9fb6", "secondary-fixed": "#ffd9e0", "on-tertiary-fixed-variant": "#3f4a3d", "on-secondary-fixed-variant": "#6b3645", "surface-container-low": "#f5f3f1", "on-secondary-container": "#7b4352", "outline": "#847376", "surface-bright": "#fbf9f7", "on-primary-fixed": "#39081c", "tertiary-fixed-dim": "#becab9", "on-tertiary-fixed": "#141e13", "surface-dim": "#dbdad8", "on-primary": "#ffffff", "secondary": "#874d5c", "tertiary-container": "#3f4a3d", "error-container": "#ffdad6", "inverse-on-surface": "#f2f0ee", "inverse-surface": "#30302f", "primary-fixed": "#ffd9e2", "on-surface": "#1b1c1b", "surface": "#fbf9f7", "secondary-fixed-dim": "#fcb3c4", "tertiary-fixed": "#dae6d5", "inverse-primary": "#ffb1c7", "surface-tint": "#8a4b5f", "primary": "#541e32", "surface-variant": "#e4e2e0", "on-error": "#ffffff", "surface-container-high": "#eae8e6", "surface-container-highest": "#e4e2e0", "primary-fixed-dim": "#ffb1c7", "on-tertiary-container": "#adb9a9", "on-tertiary": "#ffffff", "on-primary-fixed-variant": "#6f3448", "on-background": "#1b1c1b", "background": "#fbf9f7", "surface-container": "#efedec", "primary-container": "#6f3448", "secondary-container": "#ffb5c6", "error": "#ba1a1a", "on-surface-variant": "#524346", "on-secondary-fixed": "#370b1a", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "tertiary": "#293328" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "gutter-tablet": "1.5rem", "margin": "1.25rem", "gutter": "1rem", "margin-tablet": "2rem", "space-lg": "1.5rem", "margin-desktop": "3rem" }, fontFamily: { "body-md": ["Manrope"], "label-lg": ["Manrope"], "body-sm": ["Manrope"], "label-sm": ["Manrope"], "headline-sm": ["Manrope"], "headline-lg": ["Manrope"], "body-lg": ["Manrope"], "display-lg-mobile": ["Manrope"], "headline-md": ["Manrope"], "label-md": ["Manrope"], "display-lg": ["Manrope"] }, fontSize: { "body-md": ["15px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.005em", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-lg": ["17px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-full antialiased"><main class="flex-1 flex flex-col relative w-full pt-safe pb-safe bg-surface"><div class="flex flex-col w-full px-margin pb-space-lg select-none">
+<!-- Top Navigation Utility Row -->
+<div class="flex items-center justify-between pt-space-sm pb-space-md">
+<div aria-label="Step progress" class="flex items-center gap-1.5" id="step-indicators">
+<span class="step-pill h-1.5 w-7 rounded-full bg-primary transition-all duration-300 ease-out" data-step="0"></span>
+<span class="step-pill h-1.5 w-1.5 rounded-full bg-outline-variant transition-all duration-300 ease-out" data-step="1"></span>
+<span class="step-pill h-1.5 w-1.5 rounded-full bg-outline-variant transition-all duration-300 ease-out" data-step="2"></span>
+</div>
+<button class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-1 px-2.5 rounded-lg active:opacity-70 focus:outline-none" id="skip-btn" type="button">
+      Skip
+    </button>
+</div>
+<!-- Hero Visual Stage -->
+<div class="relative w-full rounded-3xl bg-surface-container-low shadow-sm flex flex-col items-center justify-center p-6 my-space-xs overflow-hidden" style="min-height: 290px;">
+<!-- Gentle Ambient Glowing Backdrops -->
+<div class="absolute -top-12 -left-12 w-48 h-48 rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-10 -right-10 w-44 h-44 rounded-full bg-secondary-fixed/40 blur-3xl pointer-events-none"></div>
+<!-- Art Canvas Container with Intertwining Rings Motif -->
+<div class="relative z-10 w-full flex items-center justify-center py-4 transition-transform duration-500 ease-out" id="illustration-container">
+<svg class="w-56 h-56 drop-shadow-md" fill="none" viewbox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialgradient cx="50%" cy="50%" id="ring-glow" r="50%">
+<stop offset="0%" stop-color="#874D5C" stop-opacity="0.15"></stop>
+<stop offset="100%" stop-color="#541E32" stop-opacity="0"></stop>
+</radialgradient>
+</defs>
+<!-- Soft Ground Glow -->
+<ellipse cx="120" cy="204" fill="#541E32" fill-opacity="0.06" rx="76" ry="12"></ellipse>
+<!-- Left Partner Orbit -->
+<circle class="transition-all duration-700 ease-out opacity-90" cx="95" cy="112" id="art-left-ring" r="54" stroke="#874D5C" stroke-linecap="round" stroke-width="12"></circle>
+<!-- Right Partner Orbit -->
+<circle class="transition-all duration-700 ease-out opacity-90" cx="145" cy="112" id="art-right-ring" r="54" stroke="#541E32" stroke-linecap="round" stroke-width="12"></circle>
+<!-- Interlocking Vessel Center Aura -->
+<path class="transition-all duration-700 ease-out" d="M120 72C130 84 136 98 136 112C136 126 130 140 120 152C110 140 104 126 104 112C104 98 110 84 120 72Z" fill="#C8AA79" fill-opacity="0.75" id="art-center-mandorla"></path>
+<!-- Intimacy Focus Points -->
+<circle class="transition-all duration-500 ease-out" cx="120" cy="80" fill="#39081C" id="art-pin-top" r="5"></circle>
+<circle class="transition-all duration-500 ease-out" cx="120" cy="144" fill="#39081C" id="art-pin-bottom" r="5"></circle>
+</svg>
+</div>
+<!-- Soft Presence Indicator Badge -->
+<div class="relative z-10 mt-1 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-bright shadow-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-60"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium" id="slide-presence-text">Synced in real-time</span>
+</div>
+</div>
+<!-- Editorial Typography & Slide Content -->
+<div class="mt-space-md flex flex-col text-center px-1">
+<div class="transition-opacity duration-300 ease-in-out" id="content-container">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight" id="slide-title">
+        Your own little world.
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2 max-w-xs mx-auto" id="slide-desc">
+        A private sanctuary where your shared moments and memories live and quietly bloom.
+      </p>
+</div>
+</div>
+<!-- Secondary Previews / Subtle Journey Map -->
+<div class="mt-space-lg grid grid-cols-2 gap-2.5">
+<div class="preview-card p-3 rounded-2xl bg-surface-container transition-all cursor-pointer shadow-sm hover:shadow-md" data-target-step="1" id="card-preview-1">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Step 02</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-1 truncate">Closer, everyday</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Shared check-ins &amp; quiet notes</p>
+</div>
+<div class="preview-card p-3 rounded-2xl bg-surface-container transition-all cursor-pointer shadow-sm hover:shadow-md" data-target-step="2" id="card-preview-2">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Step 03</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-1 truncate">Just two of you</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Encrypted, ad-free intimacy</p>
+</div>
+</div>
+<!-- Intimate Mini Photo Strip -->
+<div class="mt-3 w-full rounded-2xl bg-surface-container-low p-2.5 flex items-center gap-3">
+<img class="w-11 h-11 rounded-xl object-cover shadow-sm flex-shrink-0" data-alt="A warm film aesthetic photograph of two hands interlocked over a wooden cafe table in gentle morning light with soft shadows and romantic burgundy and cream tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD22cs_NHe20eNT_ZuKhXpBsLaqWZKEcug6xrDbjmxXa7MOWPcnnXPz7IepPPXj8Yy_Ae8hsz7-uLUhrrH0p8qp3lEAo1AEqkW2yodgt5TqXes86m1OTv2SML_6y7-j_-HV5znc8tt_2hpOJPvvbOV1qHdu5Txb7oFP6Lv0uIyJTlUJnnB3NFxZfAVp0BfBN5mBgnbV2Ok2n32nZmZsL0RU8gRQGhaX2FQHZ2dwV3s"/>
+<div class="min-w-0 flex-1">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Archive of Shared Moments</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Photos and capsules built for pairs</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0">auto_stories</span>
+</div>
+<!-- Primary Action Area -->
+<div class="mt-space-lg flex flex-col items-center">
+<button class="w-full h-14 rounded-2xl bg-primary text-on-primary font-headline-sm text-headline-sm flex items-center justify-center gap-2 shadow-md hover:bg-primary-container active:scale-[0.99] transition-all duration-200" id="next-btn" type="button">
+<span id="btn-text">Continue</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<div class="mt-space-sm flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-secondary">shield</span>
+<span class="font-label-sm text-label-sm">No social feeds. Just intimacy.</span>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    let currentStep = 0;
+    const slides = [
+      {
+        title: "Your own little world.",
+        desc: "A private sanctuary where your shared moments and memories live and quietly bloom.",
+        presence: "Synced in real-time",
+        btn: "Continue",
+        ringL: 95,
+        ringR: 145,
+        mandorlaFill: "#C8AA79",
+        mandorlaOpacity: "0.75"
+      },
+      {
+        title: "Closer, every day.",
+        desc: "Tactile daily questions, gentle pulses, and micro-journals created to keep the flame warm.",
+        presence: "Paired intimacy check-in",
+        btn: "Next Journey",
+        ringL: 105,
+        ringR: 135,
+        mandorlaFill: "#FFB5C6",
+        mandorlaOpacity: "0.9"
+      },
+      {
+        title: "Just the two of you.",
+        desc: "Zero followers, zero algorithms. An encrypted sanctuary crafted exclusively for your bond.",
+        presence: "Encrypted dual space",
+        btn: "Begin Sanctuary",
+        ringL: 112,
+        ringR: 128,
+        mandorlaFill: "#541E32",
+        mandorlaOpacity: "0.85"
+      }
+    ];
+
+    const pills = document.querySelectorAll('.step-pill');
+    const titleEl = document.getElementById('slide-title');
+    const descEl = document.getElementById('slide-desc');
+    const presenceEl = document.getElementById('slide-presence-text');
+    const btnTextEl = document.getElementById('btn-text');
+    const nextBtn = document.getElementById('next-btn');
+    const skipBtn = document.getElementById('skip-btn');
+    const contentBox = document.getElementById('content-container');
+    const ringLeft = document.getElementById('art-left-ring');
+    const ringRight = document.getElementById('art-right-ring');
+    const mandorla = document.getElementById('art-center-mandorla');
+    const pinTop = document.getElementById('art-pin-top');
+    const pinBottom = document.getElementById('art-pin-bottom');
+
+    function updateStep(step) {
+      currentStep = step;
+      const data = slides[currentStep];
+
+      // Fade out content
+      contentBox.classList.add('opacity-0');
+
+      setTimeout(() => {
+        titleEl.textContent = data.title;
+        descEl.textContent = data.desc;
+        presenceEl.textContent = data.presence;
+        btnTextEl.textContent = data.btn;
+        contentBox.classList.remove('opacity-0');
+      }, 150);
+
+      // Indicators
+      pills.forEach((pill, idx) => {
+        if (idx === currentStep) {
+          pill.className = "step-pill h-1.5 w-7 rounded-full bg-primary transition-all duration-300 ease-out";
+        } else {
+          pill.className = "step-pill h-1.5 w-1.5 rounded-full bg-outline-variant transition-all duration-300 ease-out";
+        }
+      });
+
+      // Subtle SVG transformation representing coming together
+      if (ringLeft && ringRight && mandorla) {
+        ringLeft.setAttribute('cx', data.ringL);
+        ringRight.setAttribute('cx', data.ringR);
+        mandorla.setAttribute('fill', data.mandorlaFill);
+        mandorla.setAttribute('fill-opacity', data.mandorlaOpacity);
+        if (currentStep === 2) {
+          pinTop.setAttribute('r', '7');
+          pinBottom.setAttribute('r', '7');
+        } else {
+          pinTop.setAttribute('r', '5');
+          pinBottom.setAttribute('r', '5');
+        }
+      }
+    }
+
+    nextBtn.addEventListener('click', () => {
+      if (currentStep < slides.length - 1) {
+        updateStep(currentStep + 1);
+      } else {
+        updateStep(0);
+      }
+    });
+
+    skipBtn.addEventListener('click', () => {
+      updateStep(slides.length - 1);
+    });
+
+    document.querySelectorAll('.preview-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const target = parseInt(card.getAttribute('data-target-step'), 10);
+        if (!isNaN(target)) {
+          updateStep(target);
+        }
+      });
+    });
+  })();
+</script></main></body></html>
